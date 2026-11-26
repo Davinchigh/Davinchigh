@@ -1,0 +1,30 @@
+### Hi, I'm Benedict 👋
+
+AI engineer, prompt engineer and software developer in Accra, Ghana. I build with Claude, test things properly and ship fast. Before this I was an SAP consultant and course builder, so I like software that people can actually learn to use.
+
+**Open to full-time and freelance work.** → [benedict-frimpong-boateng.vercel.app](https://benedict-frimpong-boateng.vercel.app) · [LinkedIn](https://www.linkedin.com/in/benedict-frimpong-boateng-552490249/) · [frimpongboatengbenedict@gmail.com](mailto:frimpongboatengbenedict@gmail.com)
+
+#### What I've built
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **ShopTally** | Stock, sales and mobile money reconciliation for small shops. React and TypeScript on a FastAPI REST API with MySQL, 39 API tests in GitHub Actions. | [code](https://github.com/Davinchigh/shoptally) |
+| **StudyFlow** | A study planner that turns deadlines and a class timetable into a week you can actually get through. React, Three.js, FastAPI, Postgres. | [live](https://studyflow-kappa-ashen.vercel.app) · [code](https://github.com/Davinchigh/studyflow) |
+| **AI Test Case Generator** | Paste code, a bug report or requirements and get a structured, prioritised test plan with runnable test code. Next.js and the Vercel AI SDK. | [live](https://ai-test-case-generator-one.vercel.app) |
+| **Flowline** | A dependency-free TypeScript workflow engine you can watch work: parallel steps, retries with backoff and a naive Bayes classifier. | [live](https://benedict-frimpong-boateng.vercel.app/projects/flowline) · [code](https://github.com/Davinchigh/Portfolio/tree/main/lib/flowline) |
+| **BFB MCP Server** | My portfolio as a Model Context Protocol server: connect Claude or any agent and it can search my work. Protocol written by hand. | [try it](https://benedict-frimpong-boateng.vercel.app/projects/mcp) · [code](https://github.com/Davinchigh/Portfolio/tree/main/lib/mcp) |
+| **Recall** | A BM25 search engine for my portfolio with its own evaluation set. | [try it](https://benedict-frimpong-boateng.vercel.app/projects/recall) · [code](https://github.com/Davinchigh/Portfolio/tree/main/lib/recall) |
+| **Class Planner** | Upload your timetable once, always know where your next class is. | [live](https://class-planner-stats.vercel.app) · [code](https://github.com/Davinchigh/stats-student-dashboard) |
+| **COVID-19 forecasting, Ghana** | Reproducible time-series pipeline: STL, stationarity tests, Holt-Winters and AutoReg with rolling cross-validation. | [code](https://github.com/Davinchigh/Time-Series-Analysis-of-COVID-19-Cases-Using-Holt-Winters-and-Autoregressive-Models-For-Ghana-) |
+
+Also: [Glee Garden](https://glee-garden.vercel.app) (a garden care business, brand to plan builder), [Jean Nelson Aka Hall](https://jean-nelson-aka-hall.vercel.app) (an unofficial guide to my old hall) and [Lizab House of Fashion](https://lizab-house-of-fashion.vercel.app).
+
+#### Tools I reach for
+
+TypeScript · Python · Java · React · Next.js · Tailwind · Three.js · FastAPI · Node.js · PostgreSQL · MySQL · Prisma · Supabase · Vitest · Playwright · pytest · Docker · GitHub Actions · Vercel · Claude Code · Anthropic API · MCP · n8n · SAP S/4HANA · Odoo · Figma
+
+#### Background
+
+- **CodeRaccoon**, SAP consultant, educational content creator and team lead (2025 to 2026)
+- **BSc Statistics with Computer Science**, University of Ghana, Legon
+- Certified through **Claude Academy by Anthropic** (Claude Code, MCP, AI fluency) and in **SAP S/4HANA Cloud** (Brandenburg University of Applied Sciences)
