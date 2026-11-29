@@ -8,7 +8,8 @@ AI engineer, prompt engineer and software developer in Accra, Ghana. I build wit
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **ShopTally** | Stock, sales and mobile money reconciliation for small shops. React and TypeScript on a FastAPI REST API with MySQL, 39 API tests in GitHub Actions. | [code](https://github.com/Davinchigh/shoptally) |
+| **CraveBox** | Ordering site for an Accra bakery, with a 3D cake designer and server-side pricing. Next.js and Postgres. | [live](https://cravebox-sxfx.netlify.app) |
+| **ShopTally** | Stock, sales and mobile money reconciliation for small shops. React and TypeScript on a FastAPI REST API with MySQL, 45 backend tests in GitHub Actions. | [demo](https://shoptally.vercel.app) · [code](https://github.com/Davinchigh/shoptally) |
 | **StudyFlow** | A study planner that turns deadlines and a class timetable into a week you can actually get through. React, Three.js, FastAPI, Postgres. | [live](https://studyflow-kappa-ashen.vercel.app) · [code](https://github.com/Davinchigh/studyflow) |
 | **AI Test Case Generator** | Paste code, a bug report or requirements and get a structured, prioritised test plan with runnable test code. Next.js and the Vercel AI SDK. | [live](https://ai-test-case-generator-one.vercel.app) |
 | **Flowline** | A dependency-free TypeScript workflow engine you can watch work: parallel steps, retries with backoff and a naive Bayes classifier. | [live](https://benedict-frimpong-boateng.vercel.app/projects/flowline) · [code](https://github.com/Davinchigh/Portfolio/tree/main/lib/flowline) |
@@ -27,4 +28,4 @@ TypeScript · Python · Java · React · Next.js · Tailwind · Three.js · Fast
 
 - **CodeRaccoon**, SAP consultant, educational content creator and team lead (2025 to 2026)
 - **BSc Statistics with Computer Science**, University of Ghana, Legon
-- Certified through **Claude Academy by Anthropic** (Claude Code, MCP, AI fluency) and in **SAP S/4HANA Cloud** (Brandenburg University of Applied Sciences)
+- Certified through **Claude Academy by Anthropic** (Claude Code, MCP, AI fluency) and completed the **SAP S/4HANA Cloud** end-to-end business processes course (Brandenburg University of Applied Sciences)
