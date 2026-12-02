@@ -1,8 +1,8 @@
-### Hi, I'm Benedict 👋
+### Hi, I'm Benedict
 
-AI engineer, prompt engineer and software developer in Accra, Ghana. I build with Claude, test things properly and ship fast. Before this I was an SAP consultant and course builder, so I like software that people can actually learn to use.
+Software developer and AI engineer in Accra, Ghana. I build software, AI tools and automations, and I test what I ship. I'm completing a BSc in Statistics with Computer Science at the University of Ghana (2022 to 2027), and I recently finished my National Service as an SAP Training Consultant and team lead at CodeRaccoon.
 
-**Open to full-time and freelance work.** → [benedict-frimpong-boateng.vercel.app](https://benedict-frimpong-boateng.vercel.app) · [LinkedIn](https://www.linkedin.com/in/benedict-frimpong-boateng-552490249/) · [frimpongboatengbenedict@gmail.com](mailto:frimpongboatengbenedict@gmail.com)
+**Open to full-time and freelance work: on-site, hybrid or remote.** → [benedict-frimpong-boateng.vercel.app](https://benedict-frimpong-boateng.vercel.app) · [LinkedIn](https://www.linkedin.com/in/benedict-frimpong-boateng-552490249/) · [frimpongboatengbenedict@gmail.com](mailto:frimpongboatengbenedict@gmail.com)
 
 #### What I've built
 
@@ -22,10 +22,13 @@ Also: [Glee Garden](https://glee-garden.vercel.app) (a garden care business, bra
 
 #### Tools I reach for
 
-TypeScript · Python · Java · React · Next.js · Tailwind · Three.js · FastAPI · Node.js · PostgreSQL · MySQL · Prisma · Supabase · Vitest · Playwright · pytest · Docker · GitHub Actions · Vercel · Claude Code · Anthropic API · MCP · n8n · SAP S/4HANA · Odoo · Figma
+TypeScript · Python · Java · React · Next.js · Tailwind · Three.js · FastAPI · Node.js · PostgreSQL · MySQL · Prisma · Supabase · Vitest · pytest · Docker · GitHub Actions · Vercel · Claude Code · Anthropic API · MCP · n8n · SAP S/4HANA · Odoo · Figma
 
 #### Background
 
-- **CodeRaccoon**, SAP consultant, educational content creator and team lead (2025 to 2026)
-- **BSc Statistics with Computer Science**, University of Ghana, Legon
+- **CodeRaccoon**, SAP Training Consultant, Team Lead (National Service, Nov 2025 to Aug 2026). Built SAP training courses and Fiori simulations; beta-tested the AMBYLON Craft learning platform.
+- **NextIT Consult**, Database Management Apprentice (Odoo), May to Aug 2025
+- **KNG Technologies**, Java Programming Trainee, Oct to Nov 2023
+- **Upwork**, Freelancer, 2023 to 2024
+- **BSc Statistics with Computer Science**, University of Ghana, 2022 to 2027 (expected)
 - Certified through **Claude Academy by Anthropic** (Claude Code, MCP, AI fluency) and completed the **SAP S/4HANA Cloud** end-to-end business processes course (Brandenburg University of Applied Sciences)
