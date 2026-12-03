@@ -16,7 +16,7 @@ Software developer and AI engineer in Accra, Ghana. I build software, AI tools a
 | **BFB MCP Server** | My portfolio as a Model Context Protocol server: connect Claude or any agent and it can search my work. Protocol written by hand. | [try it](https://benedict-frimpong-boateng.vercel.app/projects/mcp) · [code](https://github.com/Davinchigh/Portfolio/tree/main/lib/mcp) |
 | **Recall** | A BM25 search engine for my portfolio with its own evaluation set. | [try it](https://benedict-frimpong-boateng.vercel.app/projects/recall) · [code](https://github.com/Davinchigh/Portfolio/tree/main/lib/recall) |
 | **Class Planner** | Upload your timetable once, always know where your next class is. | [live](https://class-planner-stats.vercel.app) · [code](https://github.com/Davinchigh/stats-student-dashboard) |
-| **COVID-19 forecasting, Ghana** | Reproducible time-series pipeline: STL, stationarity tests, Holt-Winters and AutoReg with rolling cross-validation. | [code](https://github.com/Davinchigh/Time-Series-Analysis-of-COVID-19-Cases-Using-Holt-Winters-and-Autoregressive-Models-For-Ghana-) |
+| **COVID-19 forecasting, Ghana** | Reproducible time-series pipeline: STL, stationarity tests, Holt-Winters and AutoReg with rolling cross-validation. | [code](https://github.com/Davinchigh/ghana-covid19-forecasting) |
 
 Also: [Glee Garden](https://glee-garden.vercel.app) (a garden care business, brand to plan builder), [Jean Nelson Aka Hall](https://jean-nelson-aka-hall.vercel.app) (an unofficial guide to my old hall) and [Lizab House of Fashion](https://lizab-house-of-fashion.vercel.app).
 
