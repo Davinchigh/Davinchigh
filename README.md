@@ -9,7 +9,7 @@ Software developer and AI engineer in Accra, Ghana. I build software, AI tools a
 | Project | What it is | Links |
 | --- | --- | --- |
 | **CraveBox** | Ordering site for an Accra bakery, with a 3D cake designer and server-side pricing. Next.js and Postgres. | [live](https://cravebox-sxfx.netlify.app) |
-| **ShopTally** | Stock, sales and mobile money reconciliation for small shops. React and TypeScript on a FastAPI REST API with MySQL, 45 backend tests in GitHub Actions. | [demo](https://shoptally.vercel.app) · [code](https://github.com/Davinchigh/shoptally) |
+| **ShopTally** | A till that sends MoMo payment prompts (Paystack, test mode), plus mobile money reconciliation for small shops. React and TypeScript on a FastAPI REST API with MySQL, 84 backend tests in GitHub Actions. | [demo](https://shop-tally-v2.vercel.app) · [code](https://github.com/Davinchigh/ShopTallyV2) |
 | **StudyFlow** | A study planner that turns deadlines and a class timetable into a week you can actually get through. React, Three.js, FastAPI, Postgres. | [live](https://studyflow-kappa-ashen.vercel.app) · [code](https://github.com/Davinchigh/studyflow) |
 | **AI Test Case Generator** | Paste code, a bug report or requirements and get a structured, prioritised test plan with runnable test code. Next.js and the Vercel AI SDK. | [live](https://ai-test-case-generator-one.vercel.app) |
 | **Flowline** | A dependency-free TypeScript workflow engine you can watch work: parallel steps, retries with backoff and a naive Bayes classifier. | [live](https://benedict-frimpong-boateng.vercel.app/projects/flowline) · [code](https://github.com/Davinchigh/Portfolio/tree/main/lib/flowline) |
