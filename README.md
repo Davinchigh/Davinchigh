@@ -8,8 +8,9 @@ Software developer and AI engineer in Accra, Ghana. I build software, AI tools a
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **CraveBox** | Ordering site for an Accra bakery, with a 3D cake designer and server-side pricing. Next.js and Postgres. | [live](https://cravebox-sxfx.netlify.app) |
-| **ShopTally** | A till that sends MoMo payment prompts (Paystack, test mode), plus mobile money reconciliation for small shops. React and TypeScript on a FastAPI REST API (Postgres on the live demo, MySQL in Docker and CI), 101 backend tests in GitHub Actions. | [demo](https://shop-tally-v2.vercel.app) · [code](https://github.com/Davinchigh/ShopTallyV2) |
+| **CraveBox** | Ordering site for an Accra bakery, with a 3D cake designer and server-side pricing. Next.js and Postgres. | [live](https://cravebox-k.netlify.app) |
+| **OpsPilot** | An AI operations desk for small businesses: it sorts messages, drafts replies from company documents, flags risks and waits for a person to approve. Python, with evaluation checks in GitHub Actions. The public demo runs the rules engine only. | [demo](https://opspilot-nu.vercel.app) · [code](https://github.com/Davinchigh/opspilot) |
+| **ShopTally** | A till that sends MoMo payment prompts (Paystack, test mode), plus mobile money reconciliation for small shops. React and TypeScript on a FastAPI REST API (Postgres on the live demo, MySQL in Docker and CI), 102 backend tests in GitHub Actions. | [demo](https://shop-tally-v2.vercel.app) · [code](https://github.com/Davinchigh/ShopTallyV2) |
 | **StudyFlow** | A study planner that turns deadlines and a class timetable into a week you can actually get through. React, Three.js, FastAPI, Postgres. | [live](https://studyflow-st.vercel.app) · [code](https://github.com/Davinchigh/studyflow) |
 | **AI Test Case Generator** | Paste code, a bug report or requirements and get a structured, prioritised test plan with runnable test code. Next.js and the Vercel AI SDK. | [live](https://ai-test-case-generator-one.vercel.app) |
 | **Flowline** | A dependency-free TypeScript workflow engine you can watch work: parallel steps, retries with backoff and a naive Bayes classifier. | [live](https://benedict-frimpong-boateng.vercel.app/projects/flowline) · [code](https://github.com/Davinchigh/Portfolio/tree/main/lib/flowline) |
@@ -22,7 +23,7 @@ Also: [Glee Garden](https://glee-garden.vercel.app) (a garden care business, bra
 
 #### Tools I reach for
 
-TypeScript · Python · Java · React · Next.js · Tailwind · Three.js · FastAPI · Node.js · PostgreSQL · MySQL · Prisma · Supabase · Vitest · pytest · Docker · GitHub Actions · Vercel · Claude Code · Anthropic API · MCP · n8n · SAP S/4HANA · Odoo · Figma
+TypeScript · Python · Java · React · Next.js · Tailwind · Three.js · FastAPI · Node.js · PostgreSQL · MySQL · Prisma · Supabase · Vitest · pytest · Docker · GitHub Actions · Vercel · Claude Code · Anthropic API · Gemini API · MCP · n8n · SAP S/4HANA · Odoo · Figma
 
 #### Background
 
